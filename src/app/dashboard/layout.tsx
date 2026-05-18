@@ -21,7 +21,7 @@ export default async function DashboardLayout({
     return (
         <SidebarProvider>
             <div className="flex min-h-screen bg-zinc-50 font-sans">
-                <AppSidebar fullName={profile.full_name} />
+                <AppSidebar fullName={profile?.full_name ?? "User"} />
 
                 <main className="flex-1 p-8">
                     {children}

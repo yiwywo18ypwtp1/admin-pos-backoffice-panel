@@ -110,6 +110,7 @@ export function AppSidebar({ fullName }: Props) {
                 <SidebarMenu>
                     <SidebarMenuItem>
                         <SidebarMenuButton onClick={handleLogout} className="w-full flex items-center justify-center">
+                            <span>{fullName}</span>
                             <span>Logout</span>
                             <LogOut className="size-4" />
                         </SidebarMenuButton>

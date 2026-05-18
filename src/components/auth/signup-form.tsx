@@ -58,6 +58,11 @@ export function SignupForm({ ...props }: React.ComponentProps<typeof Card>) {
             });
         }
 
+        await supabase.auth.signInWithPassword({
+            email,
+            password,
+        });
+
         router.push("/dashboard");
     };
 
